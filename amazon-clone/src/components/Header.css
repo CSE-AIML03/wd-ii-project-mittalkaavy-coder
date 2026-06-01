@@ -1,0 +1,21 @@
+/* Adds the classic Amazon white-border hover effect to Navbar items */
+.nav__option, .header__location, .header__logo, .nav__cart {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+  padding: 5px 8px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: border 0.1s ease-in-out;
+}
+
+.nav__option:hover, .header__location:hover, .header__logo:hover, .nav__cart:hover {
+  border: 1px solid white;
+  border-radius: 2px;
+}
+
+/* Fixes the search bar layout */
+.header__search:focus-within {
+  box-shadow: 0 0 0 3px var(--amz-orange);
+}
